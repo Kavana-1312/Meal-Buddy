@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Sign IN</title>
+</head>
+<body>
+    <h3>SIGN IN</h3>
+    <form action="{% url 'signin' %}" method="post">
+        {% csrf_token %}
+        <label>Username </label>
+        <input type="text" name="username">
+        <br><br>
+        <label>Password </label>
+        <input type="password" name="password">
+        <br><br>
+        <button type="submit">SIGN IN</button>
+</body>
+</html>
